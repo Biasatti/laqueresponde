@@ -1,4 +1,33 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://laqueresponde.com.ar/</loc></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://laqueresponde.com.ar/</loc>
+  </url>
+  <url>
+    <loc>https://laqueresponde.com.ar/videos/desde-la-sala/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://laqueresponde.com.ar/lqr-desde-la-sala.jpg</video:thumbnail_loc>
+      <video:title>Desde la Sala en Vivo · Clásicos de la Cumbia Vol. 1 | La Que Responde</video:title>
+      <video:description>Abrimos la puerta de nuestra sala de ensayo en Zona Norte. Arrancamos con «Juan el Cartero» de Los Charros, enganchamos cuatro temas de Mario Luis y cerramos con «Querida».</video:description>
+      <video:player_loc>https://www.youtube.com/embed/dAWWJWHcYaU</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://laqueresponde.com.ar/videos/cuando-acaba-el-placer/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jn5U-KUo1QI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cuando acaba el placer · Video oficial | La Que Responde</video:title>
+      <video:description>Nos llevamos «Cuando acaba el placer» a El Loro CC. Ahí grabamos nuestra versión en cumbia de este clásico romántico, con el audio tomado en vivo.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jn5U-KUo1QI</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://laqueresponde.com.ar/videos/asi-fue/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jRV7_CEVwRY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Así Fue · En vivo en Olivos | La Que Responde</video:title>
+      <video:description>Así sonó «Así Fue» en el Auditorio 12 de Octubre de Olivos. Una versión en cumbia grabada en vivo con la gente que vino a bailar con nosotros.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jRV7_CEVwRY</video:player_loc>
+    </video:video>
+  </url>
 </urlset>
